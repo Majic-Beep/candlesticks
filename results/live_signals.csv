@@ -412,3 +412,6 @@ v1,2026-11-30 09:30,LLY,short,engulfing,1390.93,1414.7,1343.39,1415,0,skipped: p
 v2,2026-11-30 09:30,TLT,short,engulfing,81,81.42,80.37,81.47,52,"rejected: Alpaca HTTP 422: {""code"":42210000,""message"":""bracket orders must be entry orders""}",
 v2,2026-11-30 09:30,NFLX,long,engulfing,60.965,59.83,62.67,59.72,69,submitted,653f373d-9ec6-4a95-b16e-5402dd03cf96
 v3,2026-11-30 09:30,NFLX,long,engulfing,60.965,59.83,63.24,60.5,68,submitted,1bfd0b88-029c-4522-84a0-a517e0afe6b1
+v1,2026-11-30 11:30,NFLX,long,three_bar_continuation,61.345,59.84,64.35,60.5,0,skipped: position already open,
+v2,2026-11-30 11:30,NFLX,long,three_bar_continuation,61.345,59.84,63.6,60.5,56,skipped: position already open,
+v3,2026-11-30 11:30,NFLX,long,three_bar_continuation,61.345,59.84,64.35,60.5,55,skipped: position already open,
