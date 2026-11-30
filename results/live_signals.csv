@@ -432,3 +432,7 @@ v2,2026-11-30 14:30,COST,long,engulfing,1085.27,1079.98,1093.2,1079.18,3,skipped
 v1,2026-11-30 14:30,JPM,short,engulfing,324.1901,325.41,321.75,324.9899,0,skipped: position already open,
 v1,2026-11-30 14:30,AVGO,short,engulfing,326.265,329.53,319.74,327.8,0,skipped: size < 1 share or budget used up,
 v1,2026-11-30 14:30,COST,long,engulfing,1085.27,1079.98,1095.85,1083.38,0,skipped: size < 1 share or budget used up,
+v1,2026-11-30 15:30,XLF,short,engulfing,56.84,57.17,56.18,57.155,0,skipped: size < 1 share or budget used up,
+v1,2026-11-30 15:30,XLV,short,engulfing,183.295,184.59,180.7,183.62,0,skipped: position already open,
+v1,2026-11-30 15:30,SMH,short,pin_bar,448.41,452.95,439.33,452.85,0,skipped: position already open,
+v1,2026-11-30 15:30,LLY,short,engulfing,1394.21,1412.93,1356.77,1412.66,0,skipped: position already open,
