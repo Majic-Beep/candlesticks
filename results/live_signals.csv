@@ -401,3 +401,14 @@ v1,2026-11-25 14:30,TLT,short,engulfing,82.37,82.62,81.87,82.415,4,skipped: posi
 v1,2026-11-25 14:30,JPM,short,engulfing,317.03,318.55,313.99,317.43,1,submitted,665bfa7b-4d0a-487b-8a50-feebd6e7c5ca
 v1,2026-11-25 15:30,AVGO,long,three_bar_continuation,300.665,290.11,321.78,290.12,0,skipped: other variant holds the opposite side,
 v1,2026-11-25 15:30,COST,short,pin_bar,1086.46,1095.63,1068.12,1094.75,0,skipped: other variant holds the opposite side,
+v1,2026-11-30 09:30,XLE,short,pin_bar,62.27,62.7,61.41,62.66,70,submitted,b140b81d-4fae-4f82-98f4-95110f566560
+v1,2026-11-30 09:30,XLV,short,breakout,183.58,185.11,180.52,185.11,23,submitted,242ca52f-3dfb-4ae2-a1f8-bb63180e676c
+v1,2026-11-30 09:30,SMH,short,pin_bar,445.76,451.25,434.78,448.13,9,skipped: position already open,
+v1,2026-11-30 09:30,TLT,short,engulfing,81,81.42,80.16,81.23,54,"rejected: Alpaca HTTP 422: {""code"":42210000,""message"":""bracket orders must be entry orders""}",
+v1,2026-11-30 09:30,JPM,short,engulfing,323.53,327.12,316.35,324.9899,13,submitted,7a3b2037-c200-46fe-a54b-44fc2b40b61d
+v1,2026-11-30 09:30,NFLX,long,engulfing,60.965,59.83,63.24,60.5,11,submitted,273ee881-7d36-42ed-a3a9-dddc72b9fd18
+v1,2026-11-30 09:30,COST,short,breakout,1086.7675,1101.57,1057.16,1098,0,skipped: other variant holds the opposite side,
+v1,2026-11-30 09:30,LLY,short,engulfing,1390.93,1414.7,1343.39,1415,0,skipped: position already open,
+v2,2026-11-30 09:30,TLT,short,engulfing,81,81.42,80.37,81.47,52,"rejected: Alpaca HTTP 422: {""code"":42210000,""message"":""bracket orders must be entry orders""}",
+v2,2026-11-30 09:30,NFLX,long,engulfing,60.965,59.83,62.67,59.72,69,submitted,653f373d-9ec6-4a95-b16e-5402dd03cf96
+v3,2026-11-30 09:30,NFLX,long,engulfing,60.965,59.83,63.24,60.5,68,submitted,1bfd0b88-029c-4522-84a0-a517e0afe6b1
