@@ -447,3 +447,5 @@ v2,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1422.4,1398.3,0,skipped: pos
 v1,2026-12-01 10:30,SMH,long,engulfing,463.0456,453.72,481.7,454.56,1,submitted,a10b011e-ee22-4ca4-8b54-eb6abd589787
 v1,2026-12-01 10:30,COST,long,engulfing,1076.09,1071.73,1084.81,1072.71,0,skipped: size < 1 share or budget used up,
 v1,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1427.46,1398.3,0,skipped: size < 1 share or budget used up,
+v1,2026-12-01 11:30,XLE,short,engulfing,63.185,63.5,62.56,63.265,6,skipped: position already open,
+v1,2026-12-01 11:30,LLY,short,engulfing,1402.71,1409.28,1389.57,1405.19,0,skipped: other variant holds the opposite side,
