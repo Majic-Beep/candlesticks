@@ -449,3 +449,6 @@ v1,2026-12-01 10:30,COST,long,engulfing,1076.09,1071.73,1084.81,1072.71,0,skippe
 v1,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1427.46,1398.3,0,skipped: size < 1 share or budget used up,
 v1,2026-12-01 11:30,XLE,short,engulfing,63.185,63.5,62.56,63.265,6,skipped: position already open,
 v1,2026-12-01 11:30,LLY,short,engulfing,1402.71,1409.28,1389.57,1405.19,0,skipped: other variant holds the opposite side,
+v1,2026-12-01 13:30,XLF,short,pin_bar,56.995,57.12,56.74,57.055,7,submitted,ca929b50-8aea-4bb3-b9d5-1a4e1f5cce3b
+v1,2026-12-01 13:30,NFLX,short,three_bar_continuation,60.94,61.61,59.6,61.12,0,skipped: position already open,
+v1,2026-12-01 13:30,LLY,short,engulfing,1391.355,1407.2,1359.66,1405.19,0,skipped: other variant holds the opposite side,
