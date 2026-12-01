@@ -440,3 +440,10 @@ v1,2026-12-01 09:30,XLE,short,pin_bar,63.195,63.91,61.77,63.655,69,submitted,6f4
 v1,2026-12-01 09:30,AVGO,long,three_bar_reversal,335.9,323.84,360.02,324.46,7,submitted,fbf7edf3-b4c8-4f2f-9e16-818e88acd3b1
 v2,2026-12-01 09:30,AVGO,long,three_bar_reversal,335.9,323.84,353.99,324.46,7,submitted,e4f83d77-9db2-4a13-88f8-999401f14b51
 v3,2026-12-01 09:30,AVGO,long,three_bar_reversal,335.9,323.84,360.02,324.46,6,submitted,72d900a6-71a3-44ba-85ad-8fb23ccfc3de
+v3,2026-12-01 10:30,SMH,long,engulfing,463.0456,453.72,481.7,454.56,8,submitted,258242cf-2e8d-424f-837b-ddaf9a6165fa
+v3,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1427.46,1398.3,1,skipped: position already open,
+v2,2026-12-01 10:30,SMH,long,engulfing,463.0456,453.72,477.03,454.56,9,submitted,fecc481a-6ed7-4b13-9e74-dce77dfd8a5a
+v2,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1422.4,1398.3,0,skipped: position already open,
+v1,2026-12-01 10:30,SMH,long,engulfing,463.0456,453.72,481.7,454.56,1,submitted,a10b011e-ee22-4ca4-8b54-eb6abd589787
+v1,2026-12-01 10:30,COST,long,engulfing,1076.09,1071.73,1084.81,1072.71,0,skipped: size < 1 share or budget used up,
+v1,2026-12-01 10:30,LLY,long,pin_bar,1407.2,1397.07,1427.46,1398.3,0,skipped: size < 1 share or budget used up,
