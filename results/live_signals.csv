@@ -455,3 +455,6 @@ v1,2026-12-01 13:30,LLY,short,engulfing,1391.355,1407.2,1359.66,1405.19,0,skippe
 v2,2026-12-01 14:30,XOM,long,pin_bar,162.44,162.01,163.09,162.0686,7,submitted,f05a7c22-6ec7-49b5-bf25-2dd9bafb864e
 v1,2026-12-01 14:30,JPM,short,engulfing,323.805,326.19,319.04,324.9899,0,skipped: position already open,
 v1,2026-12-01 14:30,XOM,long,pin_bar,162.44,162.01,163.3,162.0686,0,skipped: size < 1 share or budget used up,
+v1,2026-12-01 15:30,GLD,short,engulfing,330.64,331.76,328.4,331.04,0,skipped: size < 1 share or budget used up,
+v1,2026-12-01 15:30,AVGO,short,engulfing,342.35,346.1,334.85,344.31,0,skipped: position already open,
+v1,2026-12-01 15:30,XOM,short,engulfing,162.17,162.66,161.19,162.48,0,skipped: other variant holds the opposite side,
