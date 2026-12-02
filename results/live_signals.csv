@@ -479,3 +479,13 @@ v2,2026-12-02 13:30,XLV,long,engulfing,183.98,183.35,184.92,183.57,23,skipped: o
 v3,2026-12-02 13:30,XLV,long,engulfing,183.98,183.35,185.24,183.57,22,skipped: other variant holds the opposite side,
 v1,2026-12-02 14:30,XLE,short,three_bar_continuation,63.55,64.02,62.61,63.895,68,submitted,f4276944-d4c3-41dc-ae05-a78ec6403e6c
 v1,2026-12-02 14:30,TLT,long,pin_bar,79.925,79.79,80.19,79.87,0,skipped: position already open,
+v1,2026-12-02 15:30,XLF,short,breakout,57.22,57.44,56.78,57.335,0,skipped: size < 1 share or budget used up,
+v1,2026-12-02 15:30,SMH,short,breakout,455.05,461.31,442.53,456.435,0,skipped: size < 1 share or budget used up,
+v1,2026-12-02 15:30,GLD,short,engulfing,335.41,336.25,333.73,335.8,0,skipped: size < 1 share or budget used up,
+v1,2026-12-02 15:30,TLT,short,engulfing,79.8,79.95,79.5,79.96,0,skipped: position already open,
+v1,2026-12-02 15:30,AVGO,short,breakout,340.29,344.1,332.67,344.31,0,skipped: position already open,
+v1,2026-12-02 15:30,COST,long,pin_bar,1090.58,1086.64,1098.46,1086.48,0,skipped: size < 1 share or budget used up,
+v2,2026-12-02 15:30,TLT,short,engulfing,79.8,79.95,79.57,79.96,53,skipped: other variant holds the opposite side,
+v2,2026-12-02 15:30,COST,long,pin_bar,1090.58,1086.64,1096.49,1086.48,3,skipped: position already open,
+v2,2026-12-02 15:30,LLY,long,engulfing,1411.86,1407.02,1419.12,1405.19,3,skipped: position already open,
+v3,2026-12-02 15:30,COST,long,pin_bar,1090.58,1086.64,1098.46,1086.48,3,skipped: position already open,
