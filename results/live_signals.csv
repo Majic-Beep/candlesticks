@@ -477,3 +477,5 @@ v1,2026-12-02 13:30,XLV,long,engulfing,183.98,183.35,185.24,183.57,23,skipped: p
 v1,2026-12-02 13:30,TLT,long,pin_bar,79.89,79.73,80.21,79.87,54,submitted,fa6cd5ab-5649-4a0e-b569-cdb40c3e496f
 v2,2026-12-02 13:30,XLV,long,engulfing,183.98,183.35,184.92,183.57,23,skipped: other variant holds the opposite side,
 v3,2026-12-02 13:30,XLV,long,engulfing,183.98,183.35,185.24,183.57,22,skipped: other variant holds the opposite side,
+v1,2026-12-02 14:30,XLE,short,three_bar_continuation,63.55,64.02,62.61,63.895,68,submitted,f4276944-d4c3-41dc-ae05-a78ec6403e6c
+v1,2026-12-02 14:30,TLT,long,pin_bar,79.925,79.79,80.19,79.87,0,skipped: position already open,
