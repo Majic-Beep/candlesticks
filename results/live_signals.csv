@@ -466,3 +466,6 @@ v2,2026-12-02 09:30,LLY,long,three_bar_reversal,1420.56,1372.03,1493.36,1372.05,
 v3,2026-12-02 09:30,XLV,long,shrinking,184.365,180.5,192.1,180.64,21,skipped: other variant holds the opposite side,
 v3,2026-12-02 09:30,LLY,long,three_bar_reversal,1420.56,1372.03,1517.62,1372.05,1,submitted,21d61e11-949c-49a9-84d6-5f1d86ad25b6
 v1,2026-12-02 10:30,TLT,long,pin_bar,79.93,79.74,80.31,79.87,54,submitted,754c1de1-6df1-4688-8ede-a05764b088c6
+v1,2026-12-02 11:30,XLV,short,engulfing,183.71,185.01,181.11,185.06,0,skipped: position already open,
+v1,2026-12-02 11:30,TLT,short,engulfing,79.89,79.98,79.71,79.96,0,skipped: position already open,
+v2,2026-12-02 11:30,TLT,short,engulfing,79.89,79.98,79.75,79.96,53,skipped: other variant holds the opposite side,
