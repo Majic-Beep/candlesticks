@@ -504,3 +504,4 @@ v1,2026-12-03 13:30,XOM,short,pin_bar,162.23,162.71,161.27,162.48,1,submitted,6b
 v2,2026-12-03 14:30,JPM,short,engulfing,320.92,322.31,318.84,322.17,13,submitted,98e4ec31-215f-47de-b123-c8b86497ca5a
 v1,2026-12-03 14:30,JPM,short,engulfing,320.92,322.31,318.14,322.17,0,skipped: position already open,
 v1,2026-12-03 14:30,NFLX,long,engulfing,59.395,58.69,60.81,59.35,0,skipped: size < 1 share or budget used up,
+v1,2026-12-03 15:30,COST,short,engulfing,1095.48,1099.91,1086.62,1098,0,skipped: size < 1 share or budget used up,
