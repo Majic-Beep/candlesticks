@@ -498,3 +498,5 @@ v3,2026-12-03 10:30,AVGO,long,engulfing,344.22,337.61,357.44,337.67,12,skipped: 
 v2,2026-12-03 10:30,AVGO,long,engulfing,344.22,337.61,354.14,337.67,12,skipped: position already open,
 v1,2026-12-03 10:30,AVGO,long,engulfing,344.22,337.61,357.44,337.67,12,skipped: position already open,
 v1,2026-12-03 11:30,JPM,short,pin_bar,321.575,322.51,319.7,322.37,13,submitted,40fe13ae-abba-41aa-8378-b04294317e99
+v2,2026-12-03 12:30,XLF,short,engulfing,56.43,56.61,56.16,56.63,74,submitted,e5faa54a-5328-4d51-a45a-4dd870a52150
+v1,2026-12-03 12:30,AVGO,short,engulfing,341.19,345.87,331.83,346.06,0,skipped: position already open,
