@@ -516,3 +516,7 @@ v1,2026-12-04 12:30,SMH,long,pin_bar,445.3,440.74,454.42,440.47,9,submitted,5cee
 v1,2026-12-04 12:30,AVGO,long,pin_bar,317.73,313.52,326.15,314.01,8,submitted,cafd17a6-3b80-4570-bc35-66c24b77161b
 v1,2026-12-04 12:30,COST,short,three_bar_continuation,1105.51,1117.11,1082.31,1107.16,0,skipped: size < 1 share or budget used up,
 v1,2026-12-04 12:30,LLY,short,engulfing,1418.9851,1437.64,1381.68,1437.14,0,skipped: position already open,
+v1,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,352.01,345,0,skipped: size < 1 share or budget used up,
+v1,2026-12-04 13:30,XOM,short,engulfing,161.935,162.73,160.35,162.6599,1,submitted,d363e594-7f39-4af6-aaa0-3bb183234feb
+v2,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,350.65,345,12,submitted,ccf544fd-4304-44f4-a1b6-f428c0047c69
+v3,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,352.01,345,12,submitted,fa952318-34f0-4d7c-8c8d-8c2f4fcf2b19
