@@ -510,3 +510,9 @@ v2,2026-12-04 09:30,JPM,short,engulfing,318.51,322.61,312.36,322.37,13,submitted
 v3,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1502.66,1398.3,2,skipped: position already open,
 v2,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1484.95,1398.3,2,skipped: position already open,
 v1,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1502.66,1398.3,2,skipped: position already open,
+v2,2026-12-04 12:30,XLF,short,three_bar_continuation,56.395,56.94,55.58,56.83,75,submitted,452e54db-4ee1-426a-9b42-167d319abc68
+v1,2026-12-04 12:30,XLF,short,three_bar_continuation,56.395,56.94,55.31,56.83,77,submitted,fb67df14-8739-499c-b1e1-b9a64feca6f1
+v1,2026-12-04 12:30,SMH,long,pin_bar,445.3,440.74,454.42,440.47,9,submitted,5cee6b59-993a-44b8-893a-69fc84a44f68
+v1,2026-12-04 12:30,AVGO,long,pin_bar,317.73,313.52,326.15,314.01,8,submitted,cafd17a6-3b80-4570-bc35-66c24b77161b
+v1,2026-12-04 12:30,COST,short,three_bar_continuation,1105.51,1117.11,1082.31,1107.16,0,skipped: size < 1 share or budget used up,
+v1,2026-12-04 12:30,LLY,short,engulfing,1418.9851,1437.64,1381.68,1437.14,0,skipped: position already open,
