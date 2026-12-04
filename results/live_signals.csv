@@ -507,3 +507,6 @@ v1,2026-12-03 14:30,NFLX,long,engulfing,59.395,58.69,60.81,59.35,0,skipped: size
 v1,2026-12-03 15:30,COST,short,engulfing,1095.48,1099.91,1086.62,1098,0,skipped: size < 1 share or budget used up,
 v1,2026-12-04 09:30,JPM,short,engulfing,318.51,322.61,310.31,322.37,13,submitted,916d3057-6644-4346-923e-a9c3fec641ef
 v2,2026-12-04 09:30,JPM,short,engulfing,318.51,322.61,312.36,322.37,13,submitted,b56f3614-b743-4006-878c-dde54cccd5d6
+v3,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1502.66,1398.3,2,skipped: position already open,
+v2,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1484.95,1398.3,2,skipped: position already open,
+v1,2026-12-04 10:30,LLY,long,engulfing,1431.815,1396.39,1502.66,1398.3,2,skipped: position already open,
