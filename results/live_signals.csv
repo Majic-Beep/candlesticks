@@ -520,3 +520,12 @@ v1,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,352.01,345,0,skipped: size 
 v1,2026-12-04 13:30,XOM,short,engulfing,161.935,162.73,160.35,162.6599,1,submitted,d363e594-7f39-4af6-aaa0-3bb183234feb
 v2,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,350.65,345,12,submitted,ccf544fd-4304-44f4-a1b6-f428c0047c69
 v3,2026-12-04 13:30,GLD,long,engulfing,346.59,343.88,352.01,345,12,submitted,fa952318-34f0-4d7c-8c8d-8c2f4fcf2b19
+v3,2026-12-04 14:30,LLY,long,engulfing,1420.815,1414.12,1434.21,1415,2,skipped: position already open,
+v2,2026-12-04 14:30,XLF,short,three_bar_continuation,56.28,56.63,55.75,56.63,48,skipped: position already open,
+v2,2026-12-04 14:30,XLV,long,engulfing,185.09,184.69,185.69,184.725,14,submitted,d88a5842-3769-4649-9176-b47d5668df36
+v2,2026-12-04 14:30,SMH,short,breakout,440.29,448.4,428.13,448.4,0,skipped: size < 1 share or budget used up,
+v2,2026-12-04 14:30,LLY,long,engulfing,1420.815,1414.12,1430.86,1415,0,skipped: position already open,
+v1,2026-12-04 14:30,XLF,short,three_bar_continuation,56.28,56.63,55.58,56.63,71,skipped: position already open,
+v1,2026-12-04 14:30,XLV,long,engulfing,185.09,184.69,185.89,184.725,21,submitted,f1ccb769-3453-41cf-8817-a0dbdfebd665
+v1,2026-12-04 14:30,SMH,short,breakout,440.29,448.4,424.07,448.4,0,skipped: size < 1 share or budget used up,
+v1,2026-12-04 14:30,LLY,long,engulfing,1420.815,1414.12,1434.21,1415,0,skipped: position already open,
