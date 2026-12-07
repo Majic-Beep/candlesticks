@@ -532,3 +532,5 @@ v1,2026-12-04 14:30,LLY,long,engulfing,1420.815,1414.12,1434.21,1415,0,skipped: 
 v1,2026-12-07 09:30,SMH,long,pin_bar,423.88,415.44,440.76,418.41,10,submitted,c72c92e1-7bcf-4246-93c7-127f067e5dee
 v1,2026-12-07 09:30,NFLX,long,three_bar_reversal,58.895,57.9,60.89,58.61,42,submitted,e906dd51-1a98-4bcc-adff-82917e0a1ad3
 v1,2026-12-07 10:30,GLD,short,engulfing,344.33,347.22,338.55,345.5,0,skipped: size < 1 share or budget used up,
+v1,2026-12-07 11:30,XLE,short,pin_bar,62.78,63.09,62.16,63.03,0,skipped: size < 1 share or budget used up,
+v2,2026-12-07 11:30,JPM,short,engulfing,315.47,317.05,313.1,317.25,13,skipped: position already open,
