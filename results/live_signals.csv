@@ -538,3 +538,6 @@ v3,2026-12-07 12:30,XOM,long,pin_bar,163.065,162.51,164.18,162.6599,25,submitted
 v2,2026-12-07 12:30,XOM,long,pin_bar,163.065,162.51,163.9,162.6599,25,submitted,d05318d6-db3d-4734-8c66-c2c2c7861672
 v1,2026-12-07 12:30,NFLX,long,engulfing,59.1303,58.33,60.73,58.61,0,skipped: position already open,
 v1,2026-12-07 12:30,XOM,long,pin_bar,163.065,162.51,164.18,162.6599,0,skipped: size < 1 share or budget used up,
+v1,2026-12-07 13:30,XLF,short,engulfing,56.26,56.45,55.88,56.38,0,skipped: position already open,
+v2,2026-12-07 13:30,XLF,short,engulfing,56.26,56.45,55.97,56.38,49,skipped: position already open,
+v2,2026-12-07 13:30,JPM,short,breakout,313.809,317.05,308.95,317.25,8,skipped: position already open,
