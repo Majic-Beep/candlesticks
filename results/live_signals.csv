@@ -570,3 +570,6 @@ v2,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.07,162.72,26,skipped: p
 v1,2026-12-08 14:30,XLF,long,three_bar_continuation,56.335,55.88,57.24,55.94,71,skipped: position already open,
 v1,2026-12-08 14:30,COST,long,pin_bar,1085.54,1082.75,1091.12,1083.38,3,submitted,a5a54d70-39d7-4ec9-9918-e3358b3b13b5
 v1,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.34,162.72,4,skipped: position already open,
+v1,2026-12-08 15:30,NFLX,short,engulfing,59.44,59.73,58.86,59.72,12,skipped: position already open,
+v1,2026-12-08 15:30,LLY,short,engulfing,1423.29,1432.55,1404.77,1423.5,0,skipped: position already open,
+v2,2026-12-08 15:30,NFLX,short,engulfing,59.44,59.73,59.0,59.72,71,skipped: other variant holds the opposite side,
