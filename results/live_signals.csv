@@ -564,3 +564,4 @@ v2,2026-12-08 11:30,COST,short,pin_bar,1086.985,1089.98,1082.49,1087.5,0,skipped
 v2,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.36,162.0686,0,skipped: position already open,
 v3,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.81,162.0686,25,skipped: position already open,
 v1,2026-12-08 12:30,TLT,short,engulfing,80.9,81.02,80.66,80.91,0,skipped: size < 1 share or budget used up,
+v1,2026-12-08 13:30,XLE,long,three_bar_continuation,62.785,62.3,63.75,62.29,0,skipped: other variant holds the opposite side,
