@@ -555,3 +555,11 @@ v2,2026-12-08 09:30,JPM,short,engulfing,311.78,315.69,305.91,313.62,13,submitted
 v2,2026-12-08 09:30,AVGO,short,engulfing,308.43,315.32,298.1,316.15,8,submitted,27d5c1ca-b154-446d-8a5b-fac9a4177e71
 v2,2026-12-08 09:30,XOM,long,engulfing,162.505,161.72,163.68,161.7901,1,submitted,13b75f30-797d-4e81-b072-eb7da70b2fbf
 v3,2026-12-08 09:30,XOM,long,engulfing,162.505,161.72,164.07,161.7901,25,submitted,1e5d041c-6187-4fd1-83b0-0d3f2d867f60
+v1,2026-12-08 11:30,XLE,long,engulfing,62.62,62.23,63.4,62.29,66,skipped: other variant holds the opposite side,
+v1,2026-12-08 11:30,JPM,short,pin_bar,308.725,310.84,304.5,309.49,13,submitted,2c87ea4e-6bf4-4a83-b62f-0f4729aea84d
+v1,2026-12-08 11:30,COST,short,pin_bar,1086.985,1089.98,1080.99,1087.5,0,skipped: size < 1 share or budget used up,
+v1,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.81,162.0686,1,submitted,aaf48b47-ec55-480f-b5e4-b792e207493d
+v2,2026-12-08 11:30,JPM,short,pin_bar,308.725,310.84,305.55,309.49,13,submitted,1d85ed22-ebb9-4c44-a433-40998c5d776c
+v2,2026-12-08 11:30,COST,short,pin_bar,1086.985,1089.98,1082.49,1087.5,0,skipped: size < 1 share or budget used up,
+v2,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.36,162.0686,0,skipped: position already open,
+v3,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.81,162.0686,25,skipped: position already open,
