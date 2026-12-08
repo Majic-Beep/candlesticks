@@ -565,3 +565,8 @@ v2,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.36,162.0686,0,skipped: 
 v3,2026-12-08 11:30,XOM,long,engulfing,162.99,162.08,164.81,162.0686,25,skipped: position already open,
 v1,2026-12-08 12:30,TLT,short,engulfing,80.9,81.02,80.66,80.91,0,skipped: size < 1 share or budget used up,
 v1,2026-12-08 13:30,XLE,long,three_bar_continuation,62.785,62.3,63.75,62.29,0,skipped: other variant holds the opposite side,
+v3,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.34,162.72,25,skipped: position already open,
+v2,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.07,162.72,26,skipped: position already open,
+v1,2026-12-08 14:30,XLF,long,three_bar_continuation,56.335,55.88,57.24,55.94,71,skipped: position already open,
+v1,2026-12-08 14:30,COST,long,pin_bar,1085.54,1082.75,1091.12,1083.38,3,submitted,a5a54d70-39d7-4ec9-9918-e3358b3b13b5
+v1,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.34,162.72,4,skipped: position already open,
