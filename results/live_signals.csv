@@ -573,3 +573,13 @@ v1,2026-12-08 14:30,XOM,long,pin_bar,163.2616,162.72,164.34,162.72,4,skipped: po
 v1,2026-12-08 15:30,NFLX,short,engulfing,59.44,59.73,58.86,59.72,12,skipped: position already open,
 v1,2026-12-08 15:30,LLY,short,engulfing,1423.29,1432.55,1404.77,1423.5,0,skipped: position already open,
 v2,2026-12-08 15:30,NFLX,short,engulfing,59.44,59.73,59.0,59.72,71,skipped: other variant holds the opposite side,
+v1,2026-12-09 09:30,XLF,long,three_bar_continuation,56.4961,56.16,57.17,56.26,77,skipped: position already open,
+v1,2026-12-09 09:30,SMH,long,engulfing,431.6,421.53,451.74,430.62,8,skipped: position already open,
+v1,2026-12-09 09:30,GLD,long,breakout,347.82,344.28,354.9,345,12,submitted,1dc0aaf8-9ab0-46b7-807e-e704d92109ec
+v1,2026-12-09 09:30,TLT,long,pin_bar,80.915,80.63,81.49,80.64,15,submitted,512a0a45-4f34-4b86-8351-02508bc5bb01
+v1,2026-12-09 09:30,COST,short,shrinking,1079.05,1087.21,1062.73,1086.48,0,skipped: size < 1 share or budget used up,
+v2,2026-12-09 09:30,GLD,long,breakout,347.82,344.28,353.13,345,12,submitted,bd888680-8336-4144-b6de-3a71552fb334
+v2,2026-12-09 09:30,TLT,long,pin_bar,80.915,80.63,81.34,80.64,52,submitted,3c7cab72-cb68-4e28-bbb0-36bc93c6572f
+v2,2026-12-09 09:30,COST,short,shrinking,1079.05,1087.21,1066.81,1086.48,3,submitted,a55bae59-b658-4d10-8868-0b5fefb9b0ec
+v3,2026-12-09 09:30,GLD,long,breakout,347.82,344.28,354.9,345,12,submitted,c681e46b-a23c-4bb4-9659-d0928d24ec15
+v3,2026-12-09 09:30,TLT,long,pin_bar,80.915,80.63,81.49,80.64,51,submitted,7f54d082-c0b0-4b21-be09-5a5edd4a5aba
