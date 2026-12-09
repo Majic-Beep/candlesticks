@@ -583,3 +583,5 @@ v2,2026-12-09 09:30,TLT,long,pin_bar,80.915,80.63,81.34,80.64,52,submitted,3c7ca
 v2,2026-12-09 09:30,COST,short,shrinking,1079.05,1087.21,1066.81,1086.48,3,submitted,a55bae59-b658-4d10-8868-0b5fefb9b0ec
 v3,2026-12-09 09:30,GLD,long,breakout,347.82,344.28,354.9,345,12,submitted,c681e46b-a23c-4bb4-9659-d0928d24ec15
 v3,2026-12-09 09:30,TLT,long,pin_bar,80.915,80.63,81.49,80.64,51,submitted,7f54d082-c0b0-4b21-be09-5a5edd4a5aba
+v1,2026-12-09 10:30,GLD,short,engulfing,346.59,349.74,340.29,348.19,0,skipped: position already open,
+v1,2026-12-09 10:30,NFLX,short,engulfing,59.85,60.67,58.21,60.68,0,skipped: position already open,
