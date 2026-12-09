@@ -617,3 +617,13 @@ v2,2026-12-09 13:30,COST,short,engulfing,1080.71,1083.34,1076.77,1083.38,0,skipp
 v3,2026-12-09 13:30,TLT,long,breakout,81.14,80.63,82.16,80.64,51,skipped: position already open,
 v2,2026-12-09 14:30,XLF,short,pin_bar,55.825,56.23,55.22,56.26,76,skipped: position already open,
 v1,2026-12-09 14:30,XLF,short,pin_bar,55.825,56.23,55.02,56.025,6,skipped: position already open,
+v1,2026-12-09 15:30,XLF,long,engulfing,56.22,55.73,57.2,55.8,6,skipped: position already open,
+v1,2026-12-09 15:30,XLE,long,three_bar_reversal,62.81,62.14,64.15,62.185,6,submitted,e36b3669-4c59-4376-b03a-a6cbf2b6fdec
+v1,2026-12-09 15:30,SMH,long,three_bar_reversal,435.75,419.57,468.11,430.62,0,skipped: position already open,
+v1,2026-12-09 15:30,AVGO,long,three_bar_reversal,316.44,306.46,336.4,312.8,0,skipped: size < 1 share or budget used up,
+v1,2026-12-09 15:30,COST,long,engulfing,1081.25,1078.17,1087.41,1079.18,0,skipped: other variant holds the opposite side,
+v1,2026-12-09 15:30,LLY,short,engulfing,1407.92,1416.33,1391.1,1415.85,0,skipped: size < 1 share or budget used up,
+v1,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,166.71,161.76,0,skipped: size < 1 share or budget used up,
+v2,2026-12-09 15:30,LLY,short,engulfing,1407.92,1416.33,1395.31,1415.85,3,submitted,6b5d889d-ece8-487d-8cc4-d8ea147c0bc8
+v2,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,165.86,161.76,5,submitted,ae1c477a-1dcd-4709-8dee-a0d909864afd
+v3,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,166.71,161.76,25,submitted,ada9e7e4-75a3-48c8-8471-2a6f5fbec2a4
