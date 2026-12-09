@@ -615,3 +615,5 @@ v2,2026-12-09 13:30,AVGO,short,engulfing,309.835,314.83,302.34,315.1,3,submitted
 v2,2026-12-09 13:30,NFLX,short,engulfing,59.225,60.26,57.67,59.865,0,skipped: other variant holds the opposite side,
 v2,2026-12-09 13:30,COST,short,engulfing,1080.71,1083.34,1076.77,1083.38,0,skipped: position already open,
 v3,2026-12-09 13:30,TLT,long,breakout,81.14,80.63,82.16,80.64,51,skipped: position already open,
+v2,2026-12-09 14:30,XLF,short,pin_bar,55.825,56.23,55.22,56.26,76,skipped: position already open,
+v1,2026-12-09 14:30,XLF,short,pin_bar,55.825,56.23,55.02,56.025,6,skipped: position already open,
