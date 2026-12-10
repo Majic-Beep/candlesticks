@@ -637,3 +637,5 @@ v1,2026-12-10 11:30,TLT,long,three_bar_continuation,81.565,80.85,83.0,80.91,53,s
 v1,2026-12-10 11:30,XOM,long,pin_bar,161.805,160.75,163.92,161.03,14,submitted,1bf85e80-4f1a-4f00-8624-12772651db7d
 v2,2026-12-10 11:30,TLT,long,three_bar_continuation,81.565,80.85,82.64,80.91,51,submitted,a308cfad-5108-4f77-9048-d6726b8c3ca5
 v3,2026-12-10 11:30,TLT,long,three_bar_continuation,81.565,80.85,83.0,80.91,51,submitted,f8eff5e1-0e9f-4750-8638-b2702255ce80
+v2,2026-12-10 12:30,XLE,short,engulfing,61.825,62.3,61.11,62.29,68,submitted,a0ba75b8-2942-45a4-bce0-5f7c71676bf8
+v1,2026-12-10 12:30,XLE,short,engulfing,61.825,62.3,60.88,62.29,0,skipped: size < 1 share or budget used up,
