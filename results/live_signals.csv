@@ -627,3 +627,9 @@ v1,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,166.71,161.76,0,sk
 v2,2026-12-09 15:30,LLY,short,engulfing,1407.92,1416.33,1395.31,1415.85,3,submitted,6b5d889d-ece8-487d-8cc4-d8ea147c0bc8
 v2,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,165.86,161.76,5,submitted,ae1c477a-1dcd-4709-8dee-a0d909864afd
 v3,2026-12-09 15:30,XOM,long,three_bar_reversal,163.31,161.61,166.71,161.76,25,submitted,ada9e7e4-75a3-48c8-8471-2a6f5fbec2a4
+v1,2026-12-10 09:30,SMH,short,pin_bar,425.07,439.52,396.17,437.0675,6,skipped: position already open,
+v1,2026-12-10 09:30,JPM,short,pin_bar,308.64,315.46,295.0,315.6,12,submitted,44ad4c6a-47aa-43e2-b8a1-0aa7505f1767
+v1,2026-12-10 09:30,COST,short,pin_bar,1070.96,1083.22,1046.44,1083.38,2,submitted,9e2d9291-612b-43b7-9844-6fc8ea946eaa
+v2,2026-12-10 09:30,SMH,short,pin_bar,425.07,439.52,403.39,440.47,5,skipped: other variant holds the opposite side,
+v2,2026-12-10 09:30,JPM,short,pin_bar,308.64,315.46,298.41,315.6,12,submitted,bddcfec6-2824-4f05-8ca8-ac4c6e0f8596
+v2,2026-12-10 09:30,COST,short,pin_bar,1070.96,1083.22,1052.57,1083.38,3,skipped: position already open,
