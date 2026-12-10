@@ -643,3 +643,9 @@ v1,2026-12-10 13:30,JPM,long,engulfing,305.99,304.09,309.79,305.38,14,skipped: p
 v1,2026-12-10 13:30,NFLX,long,pin_bar,60.17,59.75,61.01,59.72,72,submitted,69b8fe0e-deeb-4194-8d29-b33fc97635d5
 v2,2026-12-10 13:30,NFLX,long,pin_bar,60.17,59.75,60.8,59.72,22,submitted,d3cf2993-e080-4182-b9b2-ffd761434038
 v3,2026-12-10 13:30,NFLX,long,pin_bar,60.17,59.75,61.01,59.72,69,submitted,a438d023-18eb-4380-af5f-a8fd95432d0d
+v2,2026-12-10 14:30,XLV,short,breakout,179.48,181.0,177.2,181.05,0,skipped: size < 1 share or budget used up,
+v2,2026-12-10 14:30,JPM,short,engulfing,303.73,306.77,299.17,305.38,0,skipped: position already open,
+v1,2026-12-10 14:30,XLV,short,breakout,179.48,181.0,176.44,181.05,12,submitted,5897de04-efd7-4d48-8c8d-dab251d03ff5
+v1,2026-12-10 14:30,JPM,short,engulfing,303.73,306.77,297.65,305.38,0,skipped: position already open,
+v1,2026-12-10 14:30,NFLX,short,engulfing,59.865,60.3,59.0,59.865,0,skipped: position already open,
+v1,2026-12-10 14:30,XOM,long,engulfing,160.93,159.98,162.83,160.685,0,skipped: size < 1 share or budget used up,
