@@ -655,3 +655,8 @@ v1,2026-12-11 09:30,XLF,long,engulfing,54.7503,54.34,55.57,54.425,79,submitted,8
 v1,2026-12-11 09:30,XLE,short,breakout,58.905,61.99,52.73,61.94,0,skipped: size < 1 share or budget used up,
 v1,2026-12-11 09:30,JPM,long,engulfing,306.15,300.84,316.77,305.38,0,skipped: position already open,
 v2,2026-12-11 09:30,XLE,short,breakout,58.905,61.99,54.28,61.94,27,submitted,64f70d95-b57c-48ac-b5ab-d1c765eec858
+v1,2026-12-11 11:30,JPM,short,engulfing,304.15,307.34,297.77,305.38,7,skipped: position already open,
+v1,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.91,59.865,35,submitted,a72ce1f7-0d41-4987-b0e4-fcf8bcead867
+v2,2026-12-11 11:30,JPM,short,engulfing,304.15,307.34,299.37,305.38,14,skipped: position already open,
+v2,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.23,59.865,62,submitted,835205a5-ca61-4c25-9ca0-fc101e9e92e0
+v3,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.91,59.865,60,submitted,694f0b50-a556-4747-a850-ebc64fe6d31c
