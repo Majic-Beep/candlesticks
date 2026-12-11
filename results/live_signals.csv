@@ -664,3 +664,6 @@ v3,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,383.46,334.93,
 v2,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,375.42,334.93,5,submitted,f2c373b1-4549-4377-85e3-6af5714f8962
 v1,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,383.46,334.93,0,skipped: size < 1 share or budget used up,
 v2,2026-12-11 13:30,TLT,long,pin_bar,81.915,81.74,82.18,81.69,20,skipped: position already open,
+v3,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,63.03,61.26,67,skipped: position already open,
+v2,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,62.73,61.26,26,skipped: position already open,
+v1,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,63.03,61.26,70,skipped: position already open,
