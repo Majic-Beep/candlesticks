@@ -660,3 +660,6 @@ v1,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.91,59.865,35,submitted,a72
 v2,2026-12-11 11:30,JPM,short,engulfing,304.15,307.34,299.37,305.38,14,skipped: position already open,
 v2,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.23,59.865,62,submitted,835205a5-ca61-4c25-9ca0-fc101e9e92e0
 v3,2026-12-11 11:30,NFLX,long,pin_bar,61.165,59.79,63.91,59.865,60,submitted,694f0b50-a556-4747-a850-ebc64fe6d31c
+v3,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,383.46,334.93,5,submitted,d04cb885-4dc7-4962-9dce-68249a725605
+v2,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,375.42,334.93,5,submitted,f2c373b1-4549-4377-85e3-6af5714f8962
+v1,2026-12-11 12:30,AVGO,long,three_bar_continuation,351.3,335.22,383.46,334.93,0,skipped: size < 1 share or budget used up,
