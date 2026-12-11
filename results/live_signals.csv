@@ -667,3 +667,5 @@ v2,2026-12-11 13:30,TLT,long,pin_bar,81.915,81.74,82.18,81.69,20,skipped: positi
 v3,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,63.03,61.26,67,skipped: position already open,
 v2,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,62.73,61.26,26,skipped: position already open,
 v1,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,63.03,61.26,70,skipped: position already open,
+v1,2026-12-11 15:30,XLV,short,pin_bar,179.46,180.24,177.9,180.07,24,submitted,d4a5236c-4ab8-4933-9e05-f2f7df973707
+v2,2026-12-11 15:30,XLV,short,pin_bar,179.46,180.24,178.29,180.07,9,submitted,34576255-c495-46ce-9503-5d267e6bed99
