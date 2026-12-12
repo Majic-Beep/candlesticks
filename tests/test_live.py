@@ -29,7 +29,7 @@ class FakeAlpaca:
     def asset(self, s):
         return {"shortable": True, "easy_to_borrow": True}
 
-    def orders(self, status="all", after=None, limit=500):
+    def orders(self, status="all", after=None, limit=500, until=None):
         if status == "open":
             return [o for o in self.orders_ if o["status"] in live.OPEN_STATES]
         return self.orders_
@@ -69,7 +69,7 @@ class Live(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         d = self.tmp.name
-        for k in ("SIGNALS_CSV", "LIVE_JSON", "STATE_JSON", "VARIANTS_JSON"):
+        for k in ("SIGNALS_CSV", "LIVE_JSON", "STATE_JSON", "VARIANTS_JSON", "TRADES_JSON"):
             p = mock.patch.object(live, k, os.path.join(d, os.path.basename(getattr(live, k))))
             p.start()
             self.addCleanup(p.stop)
@@ -143,6 +143,14 @@ class Live(unittest.TestCase):
         t2 = out["variants"]["v2"]["report"]["trades"]
         self.assertEqual((t1[0]["reason"], t1[0]["pnl"], t1[0]["r"], t1[0]["pattern"]), ("target", 124.0, 2.0, "pin_bar"))
         self.assertEqual((t2[0]["reason"], t2[0]["pnl"]), ("time", 31.0))
+
+        # Alpaca leaves the closed trades out of the next answer: they stay in the ledger
+        self.api.orders_ = [o for o in self.api.orders_ if not o["client_order_id"].startswith("cp-")]
+        with mock.patch.object(live, "Alpaca", return_value=self.api), mock.patch.object(live, "_now", return_value=self.at(16, 1)):
+            out = live.cmd_sync(simulate=False)
+        self.assertEqual([t["pnl"] for t in out["variants"]["v1"]["report"]["trades"]], [124.0])
+        self.assertEqual([t["pnl"] for t in out["variants"]["v2"]["report"]["trades"]], [31.0])
+        self.assertEqual(out["variants"]["v1"]["open"], [])
 
 
 if __name__ == "__main__":

@@ -32,6 +32,7 @@ from .strategy import CandlePatterns, floor_qty
 SIGNALS_CSV = os.path.join(RESULTS_DIR, "live_signals.csv")
 LIVE_JSON = os.path.join(RESULTS_DIR, "live.json")
 STATE_JSON = os.path.join(RESULTS_DIR, "live_state.json")
+TRADES_JSON = os.path.join(RESULTS_DIR, "live_trades.json")  # closed trades, kept once seen
 VARIANTS_JSON = os.path.join(RESULTS_DIR, "live_variants.json")
 PREFIX = "cp-"
 CID = re.compile(r"^cp-(v\d+)-(\d{12})-([A-Z.]+)(-x)?$")
@@ -148,20 +149,28 @@ def latest_signal(symbol: str, params: Params, candles: list[Bar], tradable: set
 
 # ------------------------------------------------------------------ positions of this bot
 def our_orders(api: Alpaca, since: datetime) -> list[dict]:
-    after = since.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    """All orders of this bot submitted since `since`. Alpaca's order list is not reliable over long ranges
+    (a query from October returned only half of the bot's orders, and which ones varied), so it is read one
+    UTC day at a time, which matches a check with 3-hour windows exactly."""
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
     out, seen = [], set()
-    while True:
-        page = api.orders("all", after)
-        new = [o for o in page if o["id"] not in seen]
-        if not new:
-            break
-        for o in new:
-            seen.add(o["id"])
-            if parse_cid(o.get("client_order_id")):
-                out.append(o)
-        if len(page) < 500:
-            break
-        after = page[-1]["submitted_at"]
+    day = since.astimezone(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    end = datetime.now(timezone.utc) + timedelta(days=1)
+    while day < end:
+        after, until = day.strftime(fmt), (day + timedelta(days=1)).strftime(fmt)
+        while True:
+            page = api.orders("all", after, until=until)
+            new = [o for o in page if o["id"] not in seen]
+            if not new:
+                break
+            for o in new:
+                seen.add(o["id"])
+                if parse_cid(o.get("client_order_id")):
+                    out.append(o)
+            after = page[-1].get("submitted_at")
+            if not after:
+                break
+        day += timedelta(days=1)
     return out
 
 
@@ -357,6 +366,19 @@ def _et(iso: str | None) -> str:
     return d.strftime("%Y-%m-%d %H:%M") if d else ""
 
 
+def _load_ledger() -> dict:
+    if not os.path.exists(TRADES_JSON):
+        return {}
+    with open(TRADES_JSON) as f:
+        return json.load(f)
+
+
+def _save_ledger(ledger: dict) -> None:
+    os.makedirs(RESULTS_DIR, exist_ok=True)
+    with open(TRADES_JSON, "w") as f:
+        json.dump(dict(sorted(ledger.items(), key=lambda kv: kv[1]["exit_time"])), f, indent=0)
+
+
 def cmd_sync(simulate: bool = True) -> dict:
     api, st, variants = Alpaca(), _state(), load_variants()
     start = st.get("live_start")
@@ -367,6 +389,7 @@ def cmd_sync(simulate: bool = True) -> dict:
     exits = {o["client_order_id"][:-2]: o for o in orders if o["client_order_id"].endswith("-x")}
     signals = _read_signals()
     per = {vid: {"trades": [], "open": []} for vid in variants}
+    closed = {}
     for o in orders:
         vid, stamp, sym, is_exit = parse_cid(o["client_order_id"])
         if is_exit or vid not in per or float(o.get("filled_qty") or 0) <= 0:
@@ -391,13 +414,24 @@ def cmd_sync(simulate: bool = True) -> dict:
                 "entry": entry, "stop": stop, "target": float(tgt_leg["limit_price"]) if tgt_leg else None,
                 "qty": int(qty), "planned_ref": float(sig["ref"]) if sig.get("ref") else None}
         if exit_o is None:
-            per[vid]["open"].append(base)
+            per[vid]["open"].append({**base, "_id": o["id"]})
             continue
         px = float(exit_o["filled_avg_price"])
         ref = base["planned_ref"] or entry
         risk = abs(ref - stop) or 1e-9
-        per[vid]["trades"].append({**base, "exit_time": _et(exit_o["filled_at"]), "exit": px, "reason": reason,
-                                   "pnl": round((px - entry) * side * qty, 2), "r": round((px - entry) * side / risk, 4)})
+        closed[o["id"]] = {**base, "exit_time": _et(exit_o["filled_at"]), "exit": px, "reason": reason,
+                           "pnl": round((px - entry) * side * qty, 2), "r": round((px - entry) * side / risk, 4)}
+    # a closed trade stays in the ledger even if Alpaca leaves its orders out of a later answer
+    ledger = _load_ledger()
+    ledger.update(closed)
+    _save_ledger(ledger)
+    for oid, t in ledger.items():
+        if t["variant"] in per:
+            per[t["variant"]]["trades"].append(t)
+    per = {vid: {**p, "open": [b for b in p["open"] if b["_id"] not in ledger]} for vid, p in per.items()}
+    for p in per.values():
+        for b in p["open"]:
+            b.pop("_id", None)
     today = _now().date()
     bars = None
     if simulate:

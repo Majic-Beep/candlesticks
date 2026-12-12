@@ -55,10 +55,12 @@ class Alpaca:
     def submit(self, **order):
         return self._req("POST", "/v2/orders", body=order)
 
-    def orders(self, status: str = "all", after: str | None = None, limit: int = 500):
+    def orders(self, status: str = "all", after: str | None = None, limit: int = 500, until: str | None = None):
         q = {"status": status, "limit": limit, "nested": "true", "direction": "asc"}
         if after:
             q["after"] = after
+        if until:
+            q["until"] = until
         return self._req("GET", "/v2/orders", query=q)
 
     def order_by_client_id(self, cid: str):
