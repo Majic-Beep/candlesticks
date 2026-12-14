@@ -669,3 +669,8 @@ v2,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,62.73,61.26,26,skipped: positi
 v1,2026-12-11 14:30,NFLX,long,pin_bar,61.83,61.23,63.03,61.26,70,skipped: position already open,
 v1,2026-12-11 15:30,XLV,short,pin_bar,179.46,180.24,177.9,180.07,24,submitted,d4a5236c-4ab8-4933-9e05-f2f7df973707
 v2,2026-12-11 15:30,XLV,short,pin_bar,179.46,180.24,178.29,180.07,9,submitted,34576255-c495-46ce-9503-5d267e6bed99
+v1,2026-12-14 09:30,XLV,long,pin_bar,179.57,177.97,182.77,179.415,24,skipped: position already open,
+v1,2026-12-14 09:30,GLD,short,breakout,336.54,341.5,326.62,340.45,12,submitted,d5f03a3f-8340-4086-98ae-c72cd7bd5103
+v1,2026-12-14 09:30,NFLX,short,engulfing,59.83,62.31,54.87,62.12,5,submitted,b483a997-a94a-41c3-8bf0-5378ba1bbe6a
+v1,2026-12-14 09:30,LLY,long,pin_bar,1370.64,1356.04,1399.84,1361,0,skipped: size < 1 share or budget used up,
+v2,2026-12-14 09:30,GLD,short,breakout,336.54,341.5,329.1,341.62,12,submitted,c09880bf-a681-44e9-910d-c8e84df8f4f3
