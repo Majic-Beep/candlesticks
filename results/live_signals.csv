@@ -678,3 +678,8 @@ v1,2026-12-14 11:30,XLV,short,engulfing,178.4,180.02,175.16,179.415,20,skipped: 
 v1,2026-12-14 11:30,NFLX,short,three_bar_continuation,58.96,62.32,52.24,61.9,26,skipped: position already open,
 v2,2026-12-14 11:30,XLV,short,engulfing,178.4,180.02,175.97,180.07,23,submitted,4b087642-52f1-4a35-9ae1-a5510aee988f
 v2,2026-12-14 11:30,NFLX,short,three_bar_continuation,58.96,62.32,53.92,61.9,17,submitted,ca2ee228-9cc5-4056-a9bc-e4d6d0eeb361
+v1,2026-12-14 13:30,XLE,short,engulfing,58.445,58.81,57.71,58.8,63,submitted,2c49b897-86c9-4333-8efd-5616cf479b02
+v1,2026-12-14 13:30,NFLX,long,pin_bar,59.385,59.0,60.15,59.11,0,skipped: position already open,
+v1,2026-12-14 13:30,LLY,long,engulfing,1362.35,1356.53,1373.99,1356.54,0,skipped: size < 1 share or budget used up,
+v2,2026-12-14 13:30,XLE,short,engulfing,58.445,58.81,57.9,58.8,0,skipped: position already open,
+v2,2026-12-14 13:30,XOM,short,engulfing,151.385,152.14,150.25,152.27,0,skipped: size < 1 share or budget used up,
