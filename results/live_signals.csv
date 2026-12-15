@@ -688,3 +688,5 @@ v1,2026-12-15 09:30,AVGO,short,pin_bar,352.275,359.55,337.72,355.8,0,skipped: ot
 v1,2026-12-15 09:30,NFLX,short,engulfing,58.09,59.68,54.91,59.65,4,skipped: position already open,
 v2,2026-12-15 09:30,JPM,short,pin_bar,290.65,294.09,285.49,292.86,0,skipped: size < 1 share or budget used up,
 v2,2026-12-15 09:30,NFLX,short,engulfing,58.09,59.68,55.71,59.65,0,skipped: position already open,
+v2,2026-12-15 10:30,XLE,short,engulfing,57.49,58.45,56.05,58.205,0,skipped: position already open,
+v1,2026-12-15 10:30,XLE,short,engulfing,57.49,58.45,55.57,58.205,68,submitted,f51e0ffa-9c4e-46aa-aa56-af3e3abb4786
