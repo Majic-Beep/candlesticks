@@ -696,3 +696,4 @@ v1,2026-12-15 11:30,AVGO,short,pin_bar,353.785,357.25,346.86,355.8,0,skipped: ot
 v2,2026-12-15 11:30,XLV,short,three_bar_continuation,175.995,179.19,171.2,178.01,23,submitted,b4992a00-5f81-4087-aeee-850e309e2c26
 v2,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.57,82.13,0,skipped: position already open,
 v3,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.7,82.13,48,skipped: position already open,
+v1,2026-12-15 12:30,AVGO,short,pin_bar,352.81,357.1,344.23,355.8,0,skipped: other variant holds the opposite side,
