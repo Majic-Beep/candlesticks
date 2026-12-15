@@ -697,3 +697,7 @@ v2,2026-12-15 11:30,XLV,short,three_bar_continuation,175.995,179.19,171.2,178.01
 v2,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.57,82.13,0,skipped: position already open,
 v3,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.7,82.13,48,skipped: position already open,
 v1,2026-12-15 12:30,AVGO,short,pin_bar,352.81,357.1,344.23,355.8,0,skipped: other variant holds the opposite side,
+v2,2026-12-15 14:30,SMH,short,engulfing,414.09,418.11,408.06,418.33,0,skipped: size < 1 share or budget used up,
+v2,2026-12-15 14:30,GLD,short,pin_bar,339.9495,341.1,338.22,341.405,0,skipped: position already open,
+v1,2026-12-15 14:30,SMH,short,engulfing,414.09,418.11,406.05,418.33,0,skipped: size < 1 share or budget used up,
+v1,2026-12-15 14:30,GLD,short,pin_bar,339.9495,341.1,337.65,340.45,0,skipped: position already open,
