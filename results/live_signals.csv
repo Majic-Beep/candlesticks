@@ -690,3 +690,9 @@ v2,2026-12-15 09:30,JPM,short,pin_bar,290.65,294.09,285.49,292.86,0,skipped: siz
 v2,2026-12-15 09:30,NFLX,short,engulfing,58.09,59.68,55.71,59.65,0,skipped: position already open,
 v2,2026-12-15 10:30,XLE,short,engulfing,57.49,58.45,56.05,58.205,0,skipped: position already open,
 v1,2026-12-15 10:30,XLE,short,engulfing,57.49,58.45,55.57,58.205,68,submitted,f51e0ffa-9c4e-46aa-aa56-af3e3abb4786
+v1,2026-12-15 11:30,XLV,short,three_bar_continuation,175.995,179.19,169.61,178.01,0,skipped: size < 1 share or budget used up,
+v1,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.7,82.13,0,skipped: position already open,
+v1,2026-12-15 11:30,AVGO,short,pin_bar,353.785,357.25,346.86,355.8,0,skipped: other variant holds the opposite side,
+v2,2026-12-15 11:30,XLV,short,three_bar_continuation,175.995,179.19,171.2,178.01,23,submitted,b4992a00-5f81-4087-aeee-850e309e2c26
+v2,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.57,82.13,0,skipped: position already open,
+v3,2026-12-15 11:30,TLT,long,engulfing,82.205,81.96,82.7,82.13,48,skipped: position already open,
