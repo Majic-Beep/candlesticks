@@ -703,3 +703,5 @@ v1,2026-12-15 14:30,SMH,short,engulfing,414.09,418.11,406.05,418.33,0,skipped: s
 v1,2026-12-15 14:30,GLD,short,pin_bar,339.9495,341.1,337.65,340.45,0,skipped: position already open,
 v1,2026-12-15 15:30,JPM,short,engulfing,290.46,293.33,284.72,292.86,0,skipped: position already open,
 v2,2026-12-15 15:30,JPM,short,engulfing,290.46,293.33,286.15,292.86,0,skipped: size < 1 share or budget used up,
+v1,2026-12-16 09:30,NFLX,short,pin_bar,58.5515,59.58,56.49,59.405,0,skipped: position already open,
+v2,2026-12-16 09:30,NFLX,short,pin_bar,58.5515,59.58,57.01,59.63,1,skipped: position already open,
