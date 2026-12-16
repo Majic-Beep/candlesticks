@@ -711,3 +711,8 @@ v1,2026-12-16 11:30,TLT,short,engulfing,81.46,81.88,80.62,81.69,0,skipped: posit
 v2,2026-12-16 11:30,TLT,short,engulfing,81.46,81.88,80.83,81.69,0,skipped: position already open,
 v2,2026-12-16 12:30,NFLX,short,pin_bar,59.22,59.69,58.52,59.65,1,skipped: position already open,
 v1,2026-12-16 12:30,NFLX,short,pin_bar,59.22,59.69,58.28,59.65,0,skipped: position already open,
+v1,2026-12-16 13:30,XLF,long,engulfing,53.195,53.03,53.52,53.14,0,skipped: size < 1 share or budget used up,
+v1,2026-12-16 13:30,GLD,long,engulfing,333.365,330.97,338.15,331.04,0,skipped: position already open,
+v1,2026-12-16 13:30,NFLX,long,engulfing,59.57,59.13,60.45,59.11,0,skipped: position already open,
+v1,2026-12-16 13:30,LLY,short,engulfing,1333.935,1341.6,1318.61,1341.46,0,skipped: size < 1 share or budget used up,
+v2,2026-12-16 13:30,LLY,short,engulfing,1333.935,1341.6,1322.44,1341.46,0,skipped: size < 1 share or budget used up,
