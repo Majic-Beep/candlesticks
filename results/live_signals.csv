@@ -716,3 +716,5 @@ v1,2026-12-16 13:30,GLD,long,engulfing,333.365,330.97,338.15,331.04,0,skipped: p
 v1,2026-12-16 13:30,NFLX,long,engulfing,59.57,59.13,60.45,59.11,0,skipped: position already open,
 v1,2026-12-16 13:30,LLY,short,engulfing,1333.935,1341.6,1318.61,1341.46,0,skipped: size < 1 share or budget used up,
 v2,2026-12-16 13:30,LLY,short,engulfing,1333.935,1341.6,1322.44,1341.46,0,skipped: size < 1 share or budget used up,
+v2,2026-12-16 14:30,TLT,short,engulfing,81.555,81.67,81.38,81.66,0,skipped: position already open,
+v1,2026-12-16 14:30,TLT,short,engulfing,81.555,81.67,81.33,81.66,0,skipped: position already open,
