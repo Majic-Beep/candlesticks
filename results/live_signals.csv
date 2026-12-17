@@ -724,3 +724,7 @@ v2,2026-12-17 12:30,SMH,long,three_bar_continuation,465.1,454.82,480.52,454.56,8
 v1,2026-12-17 12:30,SMH,long,three_bar_continuation,465.1,454.82,485.66,454.56,8,submitted,1f6559c4-d925-4350-90d2-3d4771fc5a0b
 v1,2026-12-17 13:30,XLV,short,engulfing,176.99,177.75,175.47,177.51,25,submitted,a7fe7cb3-d541-4754-9261-34a9abda35b1
 v2,2026-12-17 13:30,XLV,short,engulfing,176.99,177.75,175.85,177.51,12,skipped: position already open,
+v3,2026-12-17 14:30,SMH,long,engulfing,465.83,461.78,473.93,461.93,8,skipped: position already open,
+v2,2026-12-17 14:30,SMH,long,engulfing,465.83,461.78,471.9,461.93,4,skipped: position already open,
+v1,2026-12-17 14:30,SMH,long,engulfing,465.83,461.78,473.93,461.93,9,skipped: position already open,
+v1,2026-12-17 14:30,GLD,short,pin_bar,339.555,340.34,337.99,340.01,13,skipped: position already open,
