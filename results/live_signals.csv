@@ -744,3 +744,7 @@ v1,2026-12-18 12:30,TLT,long,engulfing,80.345,80.25,80.53,80.33,1,submitted,b2f4
 v1,2026-12-18 12:30,JPM,short,engulfing,305.16,306.74,302.0,305.38,0,skipped: position already open,
 v1,2026-12-18 13:30,TLT,long,pin_bar,80.35,80.3,80.45,80.33,0,skipped: position already open,
 v2,2026-12-18 14:30,XLE,long,engulfing,59.955,59.69,60.35,59.63,51,submitted,9e7e2228-cab9-43ae-b727-20ea9ac688d2
+v1,2026-12-18 15:30,JPM,short,engulfing,304.28,305.92,301.0,305.38,0,skipped: position already open,
+v1,2026-12-18 15:30,NFLX,short,engulfing,61.55,61.89,60.87,61.9,1,skipped: position already open,
+v1,2026-12-18 15:30,LLY,long,engulfing,1316.58,1311.47,1326.8,1315.25,0,skipped: size < 1 share or budget used up,
+v2,2026-12-18 15:30,TLT,short,engulfing,80.345,80.41,80.25,80.43,0,skipped: other variant holds the opposite side,
