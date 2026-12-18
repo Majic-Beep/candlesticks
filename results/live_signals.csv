@@ -739,3 +739,6 @@ v2,2026-12-18 10:30,JPM,long,breakout,305.545,299.75,314.24,301,10,skipped: posi
 v1,2026-12-18 10:30,JPM,long,breakout,305.545,299.75,317.14,301,13,skipped: position already open,
 v1,2026-12-18 11:30,XLV,short,pin_bar,178.761,179.37,177.54,179.14,23,submitted,55cd7506-ed51-40bb-be02-bef7d3700913
 v2,2026-12-18 11:30,XLV,short,pin_bar,178.761,179.37,177.85,179.415,24,submitted,b8a239f6-c625-422f-9091-fc8260fe7d41
+v1,2026-12-18 12:30,GLD,long,three_bar_continuation,335.25,332.41,340.93,334.66,0,skipped: position already open,
+v1,2026-12-18 12:30,TLT,long,engulfing,80.345,80.25,80.53,80.33,1,submitted,b2f48835-6e45-439f-a746-878110877604
+v1,2026-12-18 12:30,JPM,short,engulfing,305.16,306.74,302.0,305.38,0,skipped: position already open,
