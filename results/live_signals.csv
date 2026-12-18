@@ -737,3 +737,5 @@ v3,2026-12-18 09:30,JPM,long,pin_bar,303.78,301.62,308.1,301.555,13,submitted,90
 v3,2026-12-18 10:30,JPM,long,breakout,305.545,299.75,317.14,301,13,skipped: position already open,
 v2,2026-12-18 10:30,JPM,long,breakout,305.545,299.75,314.24,301,10,skipped: position already open,
 v1,2026-12-18 10:30,JPM,long,breakout,305.545,299.75,317.14,301,13,skipped: position already open,
+v1,2026-12-18 11:30,XLV,short,pin_bar,178.761,179.37,177.54,179.14,23,submitted,55cd7506-ed51-40bb-be02-bef7d3700913
+v2,2026-12-18 11:30,XLV,short,pin_bar,178.761,179.37,177.85,179.415,24,submitted,b8a239f6-c625-422f-9091-fc8260fe7d41
