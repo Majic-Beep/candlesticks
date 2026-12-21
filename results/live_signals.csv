@@ -756,3 +756,8 @@ v2,2026-12-21 09:30,LLY,short,engulfing,1305.73,1320.11,1284.16,1320,3,submitted
 v3,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,310.79,304.7519,13,skipped: position already open,
 v2,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,309.57,304.7519,13,skipped: position already open,
 v1,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,310.79,304.7519,1,skipped: position already open,
+v1,2026-12-21 11:30,NFLX,long,pin_bar,62.965,62.42,64.06,62.71,6,submitted,b28d33c2-652d-46a6-884d-cdbc2f44bebc
+v1,2026-12-21 11:30,LLY,short,engulfing,1304.451,1314.68,1283.99,1315.25,0,skipped: position already open,
+v2,2026-12-21 11:30,NFLX,long,pin_bar,62.965,62.42,63.78,62.71,67,submitted,120b358f-4a33-47fd-b0c9-fa3cd01fdc5b
+v2,2026-12-21 11:30,LLY,short,engulfing,1304.451,1314.68,1289.11,1315.25,3,skipped: position already open,
+v3,2026-12-21 11:30,NFLX,long,pin_bar,62.965,62.42,64.06,62.71,63,submitted,cb672e4a-8d77-44cb-b843-44d53a82e722
