@@ -748,3 +748,8 @@ v1,2026-12-18 15:30,JPM,short,engulfing,304.28,305.92,301.0,305.38,0,skipped: po
 v1,2026-12-18 15:30,NFLX,short,engulfing,61.55,61.89,60.87,61.9,1,skipped: position already open,
 v1,2026-12-18 15:30,LLY,long,engulfing,1316.58,1311.47,1326.8,1315.25,0,skipped: size < 1 share or budget used up,
 v2,2026-12-18 15:30,TLT,short,engulfing,80.345,80.41,80.25,80.43,0,skipped: other variant holds the opposite side,
+v1,2026-12-21 09:30,XLV,long,engulfing,177.46,176.18,180.02,176.8,24,submitted,883fee5b-4312-4011-842d-74eff3f11979
+v1,2026-12-21 09:30,SMH,short,engulfing,460.64,470.72,440.48,468.14,8,submitted,3523d8c6-0b38-4177-a2e3-a6ff7d72dc7f
+v1,2026-12-21 09:30,AVGO,short,pin_bar,391.49,403.25,367.97,392.93,7,submitted,c4585cd7-8d02-4ae8-a6e3-8b3723c171dc
+v1,2026-12-21 09:30,LLY,short,engulfing,1305.73,1320.11,1276.97,1320,1,submitted,c6cff696-eadd-4a57-96e5-f01d0c6eb1b2
+v2,2026-12-21 09:30,LLY,short,engulfing,1305.73,1320.11,1284.16,1320,3,submitted,318c4ef3-297f-4016-b5f1-84e9fcb9cf9c
