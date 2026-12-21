@@ -768,3 +768,8 @@ v1,2026-12-21 13:30,GLD,short,pin_bar,331.14,332.14,329.14,332.18,0,skipped: siz
 v1,2026-12-21 13:30,TLT,short,pin_bar,80.005,80.06,79.89,80.04,0,skipped: size < 1 share or budget used up,
 v2,2026-12-21 13:30,GLD,short,pin_bar,331.14,332.14,329.64,332.18,0,skipped: size < 1 share or budget used up,
 v2,2026-12-21 13:30,TLT,short,pin_bar,80.005,80.06,79.92,80.04,0,skipped: size < 1 share or budget used up,
+v3,2026-12-21 14:30,NFLX,long,engulfing,63.005,62.68,63.66,62.71,63,skipped: position already open,
+v2,2026-12-21 14:30,SMH,long,engulfing,461.37,459.91,463.56,460.71,0,skipped: other variant holds the opposite side,
+v2,2026-12-21 14:30,NFLX,long,engulfing,63.005,62.68,63.49,62.71,0,skipped: position already open,
+v1,2026-12-21 14:30,SMH,long,engulfing,461.37,459.91,464.29,460.71,0,skipped: position already open,
+v1,2026-12-21 14:30,NFLX,long,engulfing,63.005,62.68,63.66,62.71,0,skipped: position already open,
