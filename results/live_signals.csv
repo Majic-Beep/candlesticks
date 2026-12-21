@@ -753,3 +753,6 @@ v1,2026-12-21 09:30,SMH,short,engulfing,460.64,470.72,440.48,468.14,8,submitted,
 v1,2026-12-21 09:30,AVGO,short,pin_bar,391.49,403.25,367.97,392.93,7,submitted,c4585cd7-8d02-4ae8-a6e3-8b3723c171dc
 v1,2026-12-21 09:30,LLY,short,engulfing,1305.73,1320.11,1276.97,1320,1,submitted,c6cff696-eadd-4a57-96e5-f01d0c6eb1b2
 v2,2026-12-21 09:30,LLY,short,engulfing,1305.73,1320.11,1284.16,1320,3,submitted,318c4ef3-297f-4016-b5f1-84e9fcb9cf9c
+v3,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,310.79,304.7519,13,skipped: position already open,
+v2,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,309.57,304.7519,13,skipped: position already open,
+v1,2026-12-21 10:30,JPM,long,engulfing,305.905,303.46,310.79,304.7519,1,skipped: position already open,
