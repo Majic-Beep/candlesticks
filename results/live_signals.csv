@@ -781,3 +781,13 @@ v1,2026-12-21 15:30,JPM,short,pin_bar,305.95,306.79,304.27,306.6399,0,skipped: p
 v1,2026-12-21 15:30,XOM,short,engulfing,155.91,156.4,154.93,156.055,0,skipped: size < 1 share or budget used up,
 v2,2026-12-21 15:30,SMH,long,breakout,465.935,458.85,476.56,460.71,0,skipped: other variant holds the opposite side,
 v3,2026-12-21 15:30,SMH,long,breakout,465.935,458.85,480.1,460.71,8,skipped: other variant holds the opposite side,
+v1,2026-12-22 09:30,TLT,short,pin_bar,79.9299,80.11,79.57,80.04,55,submitted,15ad8d4c-0745-4ef8-84b6-7119a700ff93
+v1,2026-12-22 09:30,JPM,long,pin_bar,306.6,304.43,310.94,304.7519,14,skipped: position already open,
+v1,2026-12-22 09:30,LLY,short,shrinking,1318.71,1347.06,1262.01,1341.06,3,submitted,a6111435-3fad-470d-b39a-fe795351eb91
+v1,2026-12-22 09:30,XOM,long,breakout,159.2,155.62,166.36,156.055,5,submitted,5b763fc9-774b-48fb-8e96-cb7ff7886d3d
+v2,2026-12-22 09:30,TLT,short,pin_bar,79.9299,80.11,79.66,80.04,53,submitted,d8d2aaa6-9819-4f88-b5fe-668c76eb49b5
+v2,2026-12-22 09:30,JPM,long,pin_bar,306.6,304.43,309.86,304.7519,13,skipped: position already open,
+v2,2026-12-22 09:30,LLY,short,shrinking,1318.71,1347.06,1276.19,1341.06,3,submitted,a7384e4c-5906-42d3-8652-6235b2cdc468
+v2,2026-12-22 09:30,XOM,long,breakout,159.2,155.62,164.57,156.055,23,submitted,80a0bb36-2c58-4cdd-99ae-faae805ac323
+v3,2026-12-22 09:30,JPM,long,pin_bar,306.6,304.43,310.94,304.7519,13,skipped: position already open,
+v3,2026-12-22 09:30,XOM,long,breakout,159.2,155.62,166.36,156.055,22,submitted,f4638cb7-290f-4270-a727-c22564e158b5
