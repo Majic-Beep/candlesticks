@@ -796,3 +796,5 @@ v1,2026-12-22 10:30,GLD,short,engulfing,329.1399,331.74,323.94,331.04,0,skipped:
 v3,2026-12-22 12:30,SMH,long,shrinking,441.39,437.27,449.63,438.03,9,submitted,c6c06390-0ccb-47bc-912f-980c5fb4d05c
 v2,2026-12-22 12:30,SMH,long,shrinking,441.39,437.27,447.57,438.03,1,submitted,f2c0e711-29d7-41b3-9d12-e34921ea6a55
 v1,2026-12-22 12:30,SMH,long,shrinking,441.39,437.27,449.63,438.03,0,skipped: size < 1 share or budget used up,
+v1,2026-12-22 13:30,XLF,short,pin_bar,55.045,55.17,54.8,55.12,2,submitted,fa0f67ea-aca4-422a-b683-3b0be4f25fc9
+v1,2026-12-22 13:30,XLV,short,engulfing,178.485,179.24,176.98,178.7,0,skipped: size < 1 share or budget used up,
