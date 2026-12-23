@@ -816,3 +816,6 @@ v2,2026-12-23 09:30,XOM,long,engulfing,158.86,157.25,161.28,158.08,0,skipped: po
 v3,2026-12-23 09:30,AVGO,long,breakout,396.09,383.74,420.79,392.93,6,skipped: other variant holds the opposite side,
 v3,2026-12-23 09:30,NFLX,long,breakout,64.345,62.99,67.05,63.28,59,submitted,8c4dd240-f63b-4823-a12e-c211bc1b3c94
 v3,2026-12-23 09:30,XOM,long,engulfing,158.86,157.25,162.08,158.08,25,skipped: position already open,
+v2,2026-12-23 10:30,LLY,short,pin_bar,1328.84,1334.62,1320.17,1331.5,0,skipped: position already open,
+v1,2026-12-23 10:30,XLV,short,engulfing,179.42,180.15,177.96,179.84,3,submitted,fcec782d-1cc9-4049-8eb1-0f1e5ff04bfe
+v1,2026-12-23 10:30,LLY,short,pin_bar,1328.84,1334.62,1317.28,1331.5,0,skipped: position already open,
