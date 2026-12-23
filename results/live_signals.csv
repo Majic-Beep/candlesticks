@@ -819,3 +819,4 @@ v3,2026-12-23 09:30,XOM,long,engulfing,158.86,157.25,162.08,158.08,25,skipped: p
 v2,2026-12-23 10:30,LLY,short,pin_bar,1328.84,1334.62,1320.17,1331.5,0,skipped: position already open,
 v1,2026-12-23 10:30,XLV,short,engulfing,179.42,180.15,177.96,179.84,3,submitted,fcec782d-1cc9-4049-8eb1-0f1e5ff04bfe
 v1,2026-12-23 10:30,LLY,short,pin_bar,1328.84,1334.62,1317.28,1331.5,0,skipped: position already open,
+v2,2026-12-23 11:30,COST,long,engulfing,1048.78,1045.5,1053.7,1044.6,4,submitted,615dfbbf-8208-4cae-a888-2cbbc4b583c9
