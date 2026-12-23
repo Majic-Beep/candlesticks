@@ -828,3 +828,6 @@ v2,2026-12-23 14:30,AVGO,long,engulfing,398.35,394.96,403.44,398.02,0,skipped: o
 v1,2026-12-23 14:30,XLE,short,engulfing,61.45,61.71,60.93,61.66,0,skipped: size < 1 share or budget used up,
 v1,2026-12-23 14:30,AVGO,long,engulfing,398.35,394.96,405.13,398.02,0,skipped: position already open,
 v1,2026-12-23 14:30,XOM,short,engulfing,159.01,159.53,157.97,159.54,0,skipped: position already open,
+v1,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.73,64.24,0,skipped: position already open,
+v2,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.48,64.24,65,skipped: position already open,
+v3,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.73,64.24,62,skipped: position already open,
