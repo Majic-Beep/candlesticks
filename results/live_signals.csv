@@ -840,3 +840,9 @@ v1,2026-12-28 10:30,TLT,long,engulfing,79.765,79.62,80.05,79.65,3,skipped: posit
 v1,2026-12-28 11:30,GLD,long,engulfing,328.73,328.14,329.91,328.35,0,skipped: position already open,
 v1,2026-12-28 11:30,TLT,short,engulfing,79.615,79.85,79.14,79.79,3,skipped: position already open,
 v2,2026-12-28 11:30,TLT,short,engulfing,79.615,79.85,79.26,79.79,50,skipped: position already open,
+v3,2026-12-28 12:30,LLY,long,three_bar_continuation,1352.4551,1346.21,1364.95,1346.5,2,submitted,8227e37a-de41-40e1-847f-a45061af96c9
+v2,2026-12-28 12:30,LLY,long,three_bar_continuation,1352.4551,1346.21,1361.82,1346.5,2,submitted,2f64ddb8-acc9-4d50-aee5-ffbb15175800
+v2,2026-12-28 12:30,XOM,long,engulfing,161.12,160.86,161.51,161.03,8,skipped: position already open,
+v1,2026-12-28 12:30,TLT,long,pin_bar,79.615,79.48,79.88,79.6,56,skipped: other variant holds the opposite side,
+v1,2026-12-28 12:30,LLY,long,three_bar_continuation,1352.4551,1346.21,1364.95,1346.5,3,submitted,400bd83b-b684-4a3d-8d01-ce5f8d690d2b
+v1,2026-12-28 12:30,XOM,long,engulfing,161.12,160.86,161.64,161.03,3,skipped: position already open,
