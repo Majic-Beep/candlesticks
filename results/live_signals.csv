@@ -831,3 +831,6 @@ v1,2026-12-23 14:30,XOM,short,engulfing,159.01,159.53,157.97,159.54,0,skipped: p
 v1,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.73,64.24,0,skipped: position already open,
 v2,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.48,64.24,65,skipped: position already open,
 v3,2026-12-23 15:30,NFLX,long,engulfing,64.75,64.26,65.73,64.24,62,skipped: position already open,
+v1,2026-12-28 09:30,TLT,short,breakout,79.67,79.88,79.25,79.79,56,skipped: position already open,
+v1,2026-12-28 09:30,NFLX,short,breakout,64.745,65.73,62.78,65.75,68,skipped: position already open,
+v2,2026-12-28 09:30,TLT,short,breakout,79.67,79.88,79.36,79.89,53,submitted,e549415c-692c-4a0e-a189-74847fc4981f
