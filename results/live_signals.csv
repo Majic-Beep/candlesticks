@@ -837,3 +837,6 @@ v2,2026-12-28 09:30,TLT,short,breakout,79.67,79.88,79.36,79.89,53,submitted,e549
 v2,2026-12-28 10:30,GLD,short,pin_bar,328.6499,329.57,327.27,329.4,12,submitted,d81c7373-3ee6-4226-b615-b0803ed3d29e
 v1,2026-12-28 10:30,GLD,short,pin_bar,328.6499,329.57,326.81,329.4,13,submitted,e3eb8bbb-c33e-4ae7-baa2-31d31b8a6ed6
 v1,2026-12-28 10:30,TLT,long,engulfing,79.765,79.62,80.05,79.65,3,skipped: position already open,
+v1,2026-12-28 11:30,GLD,long,engulfing,328.73,328.14,329.91,328.35,0,skipped: position already open,
+v1,2026-12-28 11:30,TLT,short,engulfing,79.615,79.85,79.14,79.79,3,skipped: position already open,
+v2,2026-12-28 11:30,TLT,short,engulfing,79.615,79.85,79.26,79.79,50,skipped: position already open,
