@@ -872,3 +872,4 @@ v2,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.23,55.81,1,submitted,c9613
 v2,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.7,181.87,0,skipped: position already open,
 v1,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.31,55.885,0,skipped: size < 1 share or budget used up,
 v1,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.97,181.87,0,skipped: position already open,
+v1,2026-12-29 15:30,TLT,long,pin_bar,79.445,79.35,79.63,79.42,52,skipped: position already open,
