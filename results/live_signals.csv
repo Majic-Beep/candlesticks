@@ -859,3 +859,10 @@ v1,2026-12-29 10:30,XLV,long,engulfing,181.295,180.72,182.44,180.88,24,submitted
 v1,2026-12-29 11:30,XLE,long,engulfing,62.995,62.55,63.88,62.61,70,submitted,38933048-bbf1-4338-aad5-c11969e7dc99
 v2,2026-12-29 11:30,XLE,long,engulfing,62.995,62.55,63.66,62.61,67,submitted,a4b23b59-dac2-42bc-9ab2-fd5140eae966
 v3,2026-12-29 11:30,XLE,long,engulfing,62.995,62.55,63.88,62.61,64,submitted,bf6fcc70-5994-46dc-856c-800b193c66f0
+v3,2026-12-29 12:30,COST,long,three_bar_continuation,1055.88,1050.72,1066.2,1052.14,0,skipped: size < 1 share or budget used up,
+v2,2026-12-29 12:30,SMH,short,pin_bar,444.575,446.61,441.52,447.05,8,submitted,ca2d3edf-229c-41a7-8e71-977ae5565083
+v2,2026-12-29 12:30,TLT,short,engulfing,79.38,79.51,79.18,79.49,2,submitted,4d985373-d271-4ec7-8c28-90902de6975e
+v2,2026-12-29 12:30,COST,long,three_bar_continuation,1055.88,1050.72,1063.62,1052.14,0,skipped: size < 1 share or budget used up,
+v1,2026-12-29 12:30,SMH,short,pin_bar,444.575,446.61,440.5,445.51,6,submitted,6248db75-6e33-4970-bb8c-84ffac27a157
+v1,2026-12-29 12:30,TLT,short,engulfing,79.38,79.51,79.12,79.49,3,submitted,3c7c05ca-2532-4442-bf84-0d101c0a0b4a
+v1,2026-12-29 12:30,COST,long,three_bar_continuation,1055.88,1050.72,1066.2,1052.14,0,skipped: size < 1 share or budget used up,
