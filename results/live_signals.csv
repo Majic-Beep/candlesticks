@@ -866,3 +866,9 @@ v2,2026-12-29 12:30,COST,long,three_bar_continuation,1055.88,1050.72,1063.62,105
 v1,2026-12-29 12:30,SMH,short,pin_bar,444.575,446.61,440.5,445.51,6,submitted,6248db75-6e33-4970-bb8c-84ffac27a157
 v1,2026-12-29 12:30,TLT,short,engulfing,79.38,79.51,79.12,79.49,3,submitted,3c7c05ca-2532-4442-bf84-0d101c0a0b4a
 v1,2026-12-29 12:30,COST,long,three_bar_continuation,1055.88,1050.72,1066.2,1052.14,0,skipped: size < 1 share or budget used up,
+v3,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.31,55.885,15,submitted,d55c9ca9-d823-4828-90fc-31c9b0048abf
+v3,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.97,181.87,0,skipped: position already open,
+v2,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.23,55.81,1,submitted,c9613ef9-8316-460d-8c5d-155a1fe5f5b9
+v2,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.7,181.87,0,skipped: position already open,
+v1,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.31,55.885,0,skipped: size < 1 share or budget used up,
+v1,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.97,181.87,0,skipped: position already open,
