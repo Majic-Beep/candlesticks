@@ -883,3 +883,6 @@ v1,2026-12-30 12:30,TLT,short,engulfing,79.25,79.42,78.91,79.42,0,skipped: posit
 v1,2026-12-30 13:30,XLE,short,engulfing,62.555,62.76,62.15,62.74,70,submitted,fe16ef14-1ba9-4fbe-82d0-c2721f2ff342
 v1,2026-12-30 13:30,TLT,long,engulfing,79.335,79.2,79.6,79.265,1,skipped: position already open,
 v1,2026-12-30 13:30,XOM,short,engulfing,161.75,162.18,160.89,161.76,0,skipped: size < 1 share or budget used up,
+v3,2026-12-30 14:30,COST,long,breakout,1052.38,1049.06,1059.02,1049.51,3,submitted,9c881a89-833a-4516-b7bd-b138da3d61c2
+v2,2026-12-30 14:30,COST,long,breakout,1052.38,1049.06,1057.36,1049.51,4,submitted,fc6e7ff4-312d-4139-9a89-a4deee5eb29e
+v1,2026-12-30 14:30,COST,long,breakout,1052.38,1049.06,1059.02,1049.51,0,skipped: size < 1 share or budget used up,
