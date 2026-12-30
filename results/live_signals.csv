@@ -880,3 +880,6 @@ v2,2026-12-30 09:30,SMH,short,engulfing,442.07,447.99,433.19,447.96,9,submitted,
 v1,2026-12-30 11:30,NFLX,long,engulfing,62.705,62.27,63.57,62.27,8,submitted,27c191af-790e-4c60-917b-866cf80d0fc8
 v2,2026-12-30 12:30,TLT,short,engulfing,79.25,79.42,79.0,79.42,53,skipped: position already open,
 v1,2026-12-30 12:30,TLT,short,engulfing,79.25,79.42,78.91,79.42,0,skipped: position already open,
+v1,2026-12-30 13:30,XLE,short,engulfing,62.555,62.76,62.15,62.74,70,submitted,fe16ef14-1ba9-4fbe-82d0-c2721f2ff342
+v1,2026-12-30 13:30,TLT,long,engulfing,79.335,79.2,79.6,79.265,1,skipped: position already open,
+v1,2026-12-30 13:30,XOM,short,engulfing,161.75,162.18,160.89,161.76,0,skipped: size < 1 share or budget used up,
