@@ -878,3 +878,5 @@ v1,2026-12-30 09:30,SMH,short,engulfing,442.07,447.99,430.23,447.96,10,submitted
 v1,2026-12-30 09:30,LLY,short,pin_bar,1347.755,1362.14,1318.99,1361,2,submitted,9e510530-a3de-4b80-b360-a749eb7c4d68
 v2,2026-12-30 09:30,SMH,short,engulfing,442.07,447.99,433.19,447.96,9,submitted,657ae2b2-6a50-428d-8a32-1ce9cb881357
 v1,2026-12-30 11:30,NFLX,long,engulfing,62.705,62.27,63.57,62.27,8,submitted,27c191af-790e-4c60-917b-866cf80d0fc8
+v2,2026-12-30 12:30,TLT,short,engulfing,79.25,79.42,79.0,79.42,53,skipped: position already open,
+v1,2026-12-30 12:30,TLT,short,engulfing,79.25,79.42,78.91,79.42,0,skipped: position already open,
