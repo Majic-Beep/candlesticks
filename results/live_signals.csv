@@ -873,3 +873,7 @@ v2,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.7,181.87,0,skipped: pos
 v1,2026-12-29 14:30,XLF,long,breakout,55.985,55.82,56.31,55.885,0,skipped: size < 1 share or budget used up,
 v1,2026-12-29 14:30,XLV,long,engulfing,181.89,181.35,182.97,181.87,0,skipped: position already open,
 v1,2026-12-29 15:30,TLT,long,pin_bar,79.445,79.35,79.63,79.42,52,skipped: position already open,
+v1,2026-12-30 09:30,XLV,short,pin_bar,181.63,183.01,178.87,181.915,24,submitted,14be35de-a3b3-413e-bc0d-aba004c10aea
+v1,2026-12-30 09:30,SMH,short,engulfing,442.07,447.99,430.23,447.96,10,submitted,8c1a4da0-fbc7-4a02-ba20-53f8544a66e5
+v1,2026-12-30 09:30,LLY,short,pin_bar,1347.755,1362.14,1318.99,1361,2,submitted,9e510530-a3de-4b80-b360-a749eb7c4d68
+v2,2026-12-30 09:30,SMH,short,engulfing,442.07,447.99,433.19,447.96,9,submitted,657ae2b2-6a50-428d-8a32-1ce9cb881357
