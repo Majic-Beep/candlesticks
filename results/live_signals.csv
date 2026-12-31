@@ -892,3 +892,7 @@ v2,2026-12-30 15:30,XOM,long,engulfing,161.77,161.55,162.1,161.56,26,submitted,5
 v1,2026-12-31 09:30,AVGO,short,three_bar_reversal,387.92,396.95,369.86,393.6216,9,submitted,566f38cf-f92c-4fd8-a82d-8beaaaa37ea9
 v1,2026-12-31 09:30,COST,short,engulfing,1050.175,1055.57,1039.38,1052.38,1,skipped: other variant holds the opposite side,
 v2,2026-12-31 09:30,AVGO,short,three_bar_reversal,387.92,396.95,374.38,393.6216,9,submitted,1888db91-6071-4c7b-b56a-4de55697ba45
+v2,2026-12-31 10:30,GLD,short,engulfing,326.99,329.15,323.75,329.1384,12,submitted,51d5b356-05ca-4f88-a9fc-992419225315
+v2,2026-12-31 10:30,TLT,short,three_bar_continuation,78.105,79.3,76.31,79.3,54,submitted,e7931052-e189-4579-83b8-3654612dbe10
+v1,2026-12-31 10:30,GLD,short,engulfing,326.99,329.15,322.67,329.1384,13,submitted,b10af47f-f172-4af8-a26b-413f410c848b
+v1,2026-12-31 10:30,TLT,short,three_bar_continuation,78.105,79.3,75.72,79.3,24,submitted,fa197b0e-7a19-442a-8642-71cf25c96c91
