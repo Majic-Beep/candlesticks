@@ -889,3 +889,6 @@ v1,2026-12-30 14:30,COST,long,breakout,1052.38,1049.06,1059.02,1049.51,0,skipped
 v1,2026-12-30 15:30,XLV,short,pin_bar,180.64,181.0,179.92,180.95,24,skipped: position already open,
 v1,2026-12-30 15:30,XOM,long,engulfing,161.77,161.55,162.21,161.56,27,submitted,5d1ebf8a-42ef-4b25-9774-3371d83e4c31
 v2,2026-12-30 15:30,XOM,long,engulfing,161.77,161.55,162.1,161.56,26,submitted,54371448-0ab1-4b5d-9816-965aebcc5f78
+v1,2026-12-31 09:30,AVGO,short,three_bar_reversal,387.92,396.95,369.86,393.6216,9,submitted,566f38cf-f92c-4fd8-a82d-8beaaaa37ea9
+v1,2026-12-31 09:30,COST,short,engulfing,1050.175,1055.57,1039.38,1052.38,1,skipped: other variant holds the opposite side,
+v2,2026-12-31 09:30,AVGO,short,three_bar_reversal,387.92,396.95,374.38,393.6216,9,submitted,1888db91-6071-4c7b-b56a-4de55697ba45
