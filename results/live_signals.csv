@@ -907,3 +907,6 @@ v1,2026-12-31 13:30,XOM,short,pin_bar,162.68,163.05,161.94,162.72,0,skipped: siz
 v2,2026-12-31 13:30,GLD,short,engulfing,327.47,328.67,325.67,328.35,2,skipped: position already open,
 v2,2026-12-31 13:30,COST,long,engulfing,1049.6,1042.92,1059.62,1044.6,0,skipped: size < 1 share or budget used up,
 v3,2026-12-31 13:30,COST,long,engulfing,1049.6,1042.92,1062.96,1044.6,3,submitted,f219cea4-e943-45ff-a493-82f09d80ae76
+v2,2026-12-31 14:30,XLE,long,engulfing,62.66,62.55,62.82,62.505,13,skipped: position already open,
+v2,2026-12-31 14:30,XOM,long,engulfing,162.83,162.61,163.16,162.6599,5,submitted,21f7a335-16e9-4938-a7fb-12e3b649c85e
+v1,2026-12-31 14:30,XOM,long,engulfing,162.83,162.61,163.27,162.6599,0,skipped: size < 1 share or budget used up,
