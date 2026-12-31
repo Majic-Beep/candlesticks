@@ -896,3 +896,6 @@ v2,2026-12-31 10:30,GLD,short,engulfing,326.99,329.15,323.75,329.1384,12,submitt
 v2,2026-12-31 10:30,TLT,short,three_bar_continuation,78.105,79.3,76.31,79.3,54,submitted,e7931052-e189-4579-83b8-3654612dbe10
 v1,2026-12-31 10:30,GLD,short,engulfing,326.99,329.15,322.67,329.1384,13,submitted,b10af47f-f172-4af8-a26b-413f410c848b
 v1,2026-12-31 10:30,TLT,short,three_bar_continuation,78.105,79.3,75.72,79.3,24,submitted,fa197b0e-7a19-442a-8642-71cf25c96c91
+v3,2026-12-31 12:30,XLE,long,engulfing,62.64,62.48,62.96,62.49,64,submitted,c4996afe-774f-4c6d-94b5-91f92051360b
+v2,2026-12-31 12:30,XLE,long,engulfing,62.64,62.48,62.88,62.49,67,submitted,3eaa8e5f-15cc-4e37-9ca2-df8f1778eab7
+v1,2026-12-31 12:30,XLE,long,engulfing,62.64,62.48,62.96,62.49,0,skipped: size < 1 share or budget used up,
